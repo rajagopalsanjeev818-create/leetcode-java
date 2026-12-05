@@ -13,6 +13,7 @@ My LeetCode problem solving journey in Java.
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0088-merge-sorted-array) |
@@ -77,6 +78,7 @@ My LeetCode problem solving journey in Java.
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0088-merge-sorted-array) |
 | [0392-is-subsequence](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0392-is-subsequence) |
