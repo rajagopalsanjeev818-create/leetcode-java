@@ -9,6 +9,7 @@ My LeetCode problem solving journey in Java.
 | [0069-sqrtx](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0069-sqrtx) |
 | [0509-fibonacci-number](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [2396-strictly-palindromic-number](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/2396-strictly-palindromic-number) |
 ## Array
 |  |
 | ------- |
@@ -81,6 +82,7 @@ My LeetCode problem solving journey in Java.
 | [0392-is-subsequence](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0455-assign-cookies) |
 | [0942-di-string-match](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0942-di-string-match) |
+| [2396-strictly-palindromic-number](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/2396-strictly-palindromic-number) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -129,4 +131,8 @@ My LeetCode problem solving journey in Java.
 |  |
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/2243-calculate-digit-sum-of-a-string) |
+## Brainteaser
+|  |
+| ------- |
+| [2396-strictly-palindromic-number](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/2396-strictly-palindromic-number) |
 <!---LeetCode Topics End-->
