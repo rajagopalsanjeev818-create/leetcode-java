@@ -9,6 +9,7 @@ My LeetCode problem solving journey in Java.
 | [0009-palindrome-number](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0069-sqrtx) |
 | [0509-fibonacci-number](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0509-fibonacci-number) |
+| [0877-stone-game](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0877-stone-game) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [2396-strictly-palindromic-number](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/2396-strictly-palindromic-number) |
 ## Array
@@ -22,6 +23,7 @@ My LeetCode problem solving journey in Java.
 | [0455-assign-cookies](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0455-assign-cookies) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0860-lemonade-change](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0860-lemonade-change) |
+| [0877-stone-game](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0877-stone-game) |
 | [0942-di-string-match](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0942-di-string-match) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1572-matrix-diagonal-sum](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1572-matrix-diagonal-sum) |
@@ -62,6 +64,7 @@ My LeetCode problem solving journey in Java.
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0392-is-subsequence](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0509-fibonacci-number) |
+| [0877-stone-game](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0877-stone-game) |
 ## Recursion
 |  |
 | ------- |
@@ -138,4 +141,16 @@ My LeetCode problem solving journey in Java.
 |  |
 | ------- |
 | [2396-strictly-palindromic-number](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/2396-strictly-palindromic-number) |
+## Minimax
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0877-stone-game) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0877-stone-game) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
