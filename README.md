@@ -6,6 +6,7 @@ My LeetCode problem solving journey in Java.
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0069-sqrtx) |
 | [0509-fibonacci-number](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
