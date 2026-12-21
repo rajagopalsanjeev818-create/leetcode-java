@@ -8,6 +8,7 @@ My LeetCode problem solving journey in Java.
 | ------- |
 | [0009-palindrome-number](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0069-sqrtx) |
+| [0089-gray-code](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0089-gray-code) |
 | [0509-fibonacci-number](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0877-stone-game) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -154,4 +155,12 @@ My LeetCode problem solving journey in Java.
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0877-stone-game) |
+## Backtracking
+|  |
+| ------- |
+| [0089-gray-code](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0089-gray-code) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0089-gray-code](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0089-gray-code) |
 <!---LeetCode Topics End-->
