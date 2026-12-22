@@ -56,6 +56,7 @@ My LeetCode problem solving journey in Java.
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -104,6 +105,7 @@ My LeetCode problem solving journey in Java.
 | [1816-truncate-sentence](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1816-truncate-sentence) |
 | [1859-sorting-the-sentence](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1859-sorting-the-sentence) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
 | ------- |
@@ -114,6 +116,7 @@ My LeetCode problem solving journey in Java.
 | [1710-maximum-units-on-a-truck](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1710-maximum-units-on-a-truck) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Newton's Method
 |  |
 | ------- |
@@ -131,6 +134,7 @@ My LeetCode problem solving journey in Java.
 |  |
 | ------- |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Database
 |  |
 | ------- |
@@ -163,4 +167,8 @@ My LeetCode problem solving journey in Java.
 |  |
 | ------- |
 | [0089-gray-code](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0089-gray-code) |
+## Hash Table
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
