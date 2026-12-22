@@ -12,6 +12,7 @@ My LeetCode problem solving journey in Java.
 | [0509-fibonacci-number](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0877-stone-game) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2396-strictly-palindromic-number](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/2396-strictly-palindromic-number) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 ## Array
@@ -32,6 +33,7 @@ My LeetCode problem solving journey in Java.
 | [1710-maximum-units-on-a-truck](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1710-maximum-units-on-a-truck) |
 | [1816-truncate-sentence](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1816-truncate-sentence) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -163,12 +165,22 @@ My LeetCode problem solving journey in Java.
 |  |
 | ------- |
 | [0089-gray-code](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0089-gray-code) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0089-gray-code](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0089-gray-code) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Hash Table
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Combinatorics
+|  |
+| ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1863-sum-of-all-subset-xor-totals) |
+## Enumeration
+|  |
+| ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1863-sum-of-all-subset-xor-totals) |
 <!---LeetCode Topics End-->
