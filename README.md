@@ -68,6 +68,7 @@ My LeetCode problem solving journey in Java.
 |  |
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0338-counting-bits](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0877-stone-game) |
@@ -172,6 +173,7 @@ My LeetCode problem solving journey in Java.
 |  |
 | ------- |
 | [0089-gray-code](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0089-gray-code) |
+| [0338-counting-bits](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0338-counting-bits) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Hash Table
 |  |
