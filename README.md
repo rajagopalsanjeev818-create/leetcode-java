@@ -28,6 +28,7 @@ My LeetCode problem solving journey in Java.
 | [0860-lemonade-change](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0860-lemonade-change) |
 | [0877-stone-game](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0877-stone-game) |
 | [0942-di-string-match](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0942-di-string-match) |
+| [1051-height-checker](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1051-height-checker) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1528-shuffle-string](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1528-shuffle-string) |
 | [1572-matrix-diagonal-sum](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1572-matrix-diagonal-sum) |
@@ -53,6 +54,7 @@ My LeetCode problem solving journey in Java.
 | [0075-sort-colors](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0088-merge-sorted-array) |
 | [0455-assign-cookies](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0455-assign-cookies) |
+| [1051-height-checker](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1051-height-checker) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1710-maximum-units-on-a-truck](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1710-maximum-units-on-a-truck) |
 | [1859-sorting-the-sentence](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1859-sorting-the-sentence) |
@@ -101,6 +103,7 @@ My LeetCode problem solving journey in Java.
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0075-sort-colors) |
+| [1051-height-checker](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1051-height-checker) |
 | [1859-sorting-the-sentence](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1859-sorting-the-sentence) |
 ## String
 |  |
@@ -140,6 +143,7 @@ My LeetCode problem solving journey in Java.
 ## Counting Sort
 |  |
 | ------- |
+| [1051-height-checker](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1051-height-checker) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Database
