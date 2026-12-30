@@ -96,6 +96,7 @@ My LeetCode problem solving journey in Java.
 | [0455-assign-cookies](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0455-assign-cookies) |
 | [0942-di-string-match](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/0942-di-string-match) |
 | [2396-strictly-palindromic-number](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/2396-strictly-palindromic-number) |
+| [3794-reverse-string-prefix](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/3794-reverse-string-prefix) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -111,6 +112,7 @@ My LeetCode problem solving journey in Java.
 | [1859-sorting-the-sentence](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/1859-sorting-the-sentence) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3794-reverse-string-prefix](https://github.com/rajagopalsanjeev818-create/leetcode-java/tree/master/3794-reverse-string-prefix) |
 ## Greedy
 |  |
 | ------- |
